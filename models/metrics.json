@@ -1,11 +1,11 @@
 {
-  "val_mae": 2.5101,
-  "val_rmse": 4.2604,
-  "val_r2": 0.9883,
-  "test_mae": 2.1003,
-  "test_rmse": 4.0539,
+  "val_mae": 2.5111,
+  "val_rmse": 4.2624,
+  "val_r2": 0.9882,
+  "test_mae": 2.0983,
+  "test_rmse": 4.0491,
   "test_r2": 0.992,
-  "baseline_mae": 2.8629,
-  "baseline_rmse": 5.9585,
+  "baseline_mae": 2.866,
+  "baseline_rmse": 5.9555,
   "baseline_r2": 0.9826
 }
